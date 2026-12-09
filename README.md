@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Deepa!</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Android+Software+Engineer+%40+;Chromium+%26+Browser+Privacy;AOSP+%26+System+Apps;AI+%26+Systems+Software+Engineer" alt="Typing Animation" />
-</p>
-
-<p align="center">
   <strong>Android Software Engineer, based in California.</strong>
 </p>
 
@@ -28,8 +24,6 @@
   <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="45" height="45"/> </a>
   <!-- Linux -->
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/> </a>
-  <!-- Apple/macOS -->
-  <a href="https://www.apple.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apple/apple-original.svg" alt="macOS" width="45" height="45"/> </a>
   <!-- Windows -->
   <a href="https://www.microsoft.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Windows" width="45" height="45"/> </a>
   <!-- C -->
