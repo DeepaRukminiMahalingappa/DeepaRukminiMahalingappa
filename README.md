@@ -1,110 +1,139 @@
-<h1 align="center">Hi 👋, I'm Deepa!</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:143D59,100:0E7C86&height=185&section=header&text=Hi%2C%20I%27m%20Deepa&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor&descAlignY=60&descSize=17" alt="Hi, I'm Deepa — Open Source Contributor" />
 
-<p align="center">
-  <strong>Android Software Engineer, based in California.</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:78deepurm12@gmail.com"><img src="https://img.shields.io/badge/Gmail-78deepurm12%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
+<a href="https://github.com/DeepaRukminiMahalingappa"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=0E7C86&center=true&vCenter=true&width=760&lines=Android+Software+Engineer;AOSP+%7C+Open+Source+Contributor;Digital+Artist+%7C+Video+Editor" alt="Android Software Engineer, AOSP, Open Source Contributor, Digital Artist, Video Editor" /></a>
 
-<p align="center">
-  <a href="https://linkedin.com/in/deepa-rm/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://fb.com/twinklerdee" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-  <a href="https://instagram.com/twinkler_dee" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-</p>
+### Code by profession, art by passion, editing by obsession — dinner is usually Asian and spicy.
+
+📍 California, USA
+
+<a href="https://linkedin.com/in/deepa-rm/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://scholar.google.com/citations?user=Jl-Ue0IAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+<a href="https://instagram.com/twinkler_dee"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://fb.com/twinklerdee"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="mailto:78deepurm12@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+
+<br /><br />
+<a href="https://review.calyxos.org/dashboard/1000227"><img src="https://img.shields.io/badge/Gerrit%20Dashboard-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="CalyxOS Gerrit Dashboard" /></a>
+<a href="https://gitlab.com/CalyxOS"><img src="https://img.shields.io/badge/GitLab%20%7C%20CalyxOS-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="CalyxOS on GitLab" /></a>
+
+<br />
+<img src="https://komarev.com/ghpvc/?username=DeepaRukminiMahalingappa&label=Profile%20views&color=0e7c86&style=flat" alt="Profile views" />
+
+[About](#about) · [Where I Work](#where-i-work) · [Technical Skills](#technical-skills) · [Beyond the Code](#beyond-the-code) · [Publications](#publications)
+
+</div>
 
 ---
 
-### 💻 Technical Architecture & Stack
+## About
 
-#### 🚀 Systems, Core & Operating Systems
-<p align="left">
-  <!-- Android -->
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="45" height="45"/> </a>
-  <!-- Linux -->
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/> </a>
-  <!-- Windows -->
-  <a href="https://www.microsoft.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Windows" width="45" height="45"/> </a>
-  <!-- C -->
-  <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/> </a>
-  <!-- C++ -->
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/> </a>
-  <!-- Java -->
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="45" height="45"/> </a>
-  <!-- Git -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/> </a>
-  <!-- ADB Badge -->
-  <img src="https://img.shields.io/badge/ADB--Android_Debug_Bridge-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="ADB" height="35"/>
+Android software engineer specializing in privacy-focused AOSP and Chromium development and release engineering. I maintain CalyxOS Chromium releases and privacy patches, improve System Updater quality, and build framework-level safety features. My prior experience is in 4G/5G cellular protocol testing.
+
+---
+
+## Where I Work
+
+<div align="center">
+
+<a href="https://review.calyxos.org/dashboard/1000227"><img src="https://img.shields.io/badge/Gerrit-Code%20Review-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit Code Review" /></a>
+<a href="https://gitlab.com/CalyxOS"><img src="https://img.shields.io/badge/GitLab-Issues%20%26%20Source-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab Issues and Source" /></a>
+
+I usually work in **Gerrit** for code review and **GitLab** for CalyxOS issues and source collaboration.
+
+</div>
+
+---
+
+## Technical Skills
+
+### Android & Platforms
+
+<p>
+<img src="https://img.shields.io/badge/Android%20Framework-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Android Framework" />
+<img src="https://img.shields.io/badge/AOSP%20(Soong)-0E7C86?style=for-the-badge&logo=android&logoColor=white" alt="AOSP (Soong)" />
+<img src="https://img.shields.io/badge/Chromium-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chromium" />
+<img src="https://img.shields.io/badge/OTA%20%2F%20UpdateEngine-334155?style=for-the-badge&logo=android&logoColor=white" alt="OTA / UpdateEngine" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/Linux-334155?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
 </p>
 
-#### 🌐 Chromium & Open-Source Workflow
-<p align="left">
-  <!-- Chromium -->
-  <img src="https://img.shields.io/badge/Chromium-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chromium" height="35"/>
-  <!-- AOSP -->
-  <img src="https://img.shields.io/badge/AOSP-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="AOSP" height="35"/>
-  <!-- Gerrit -->
-  <img src="https://img.shields.io/badge/Gerrit_Code_Review-EEEEEE?style=for-the-badge&logo=gerrit&logoColor=black" alt="Gerrit" height="35"/>
-  <!-- GitLab -->
-  <a href="https://gitlab.com" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" height="35"/> </a>
-  <!-- GN / Ninja -->
-  <img src="https://img.shields.io/badge/GN_%2F_Ninja_Builds-555555?style=for-the-badge&logo=ninja&logoColor=white" alt="GN / Ninja" height="35"/>
+### Languages
+
+<p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C%2B%2B" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-B7A600?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
 </p>
 
+### Tools & Testing
 
-#### 📡 Wireless Protocol & Telecom Validation
-<p align="left">
-  <!-- 4G/5G NR -->
-  <img src="https://img.shields.io/badge/4G_LTE_%2F_5G_NR-FF6F00?style=for-the-badge&logo=antenna&logoColor=white" alt="4G LTE & 5G NR" height="35"/>
-  <!-- Qualcomm QXDM/QCAT -->
-  <img src="https://img.shields.io/badge/Qualcomm_QXDM_%26_QCAT-00539B?style=for-the-badge&logo=qualcomm&logoColor=white" alt="Qualcomm Tools" height="35"/>
-  <!-- Wireshark -->
-  <a href="https://www.wireshark.org" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" height="35"/> </a>
-  <!-- IMS & VoLTE Readiness -->
-  <img src="https://img.shields.io/badge/IMS_%26_VoLTE_Readiness-008080?style=for-the-badge&logo=googleplay&logoColor=white" alt="IMS & VoLTE" height="35"/>
-  <!-- 3GPP Compliance -->
-  <img src="https://img.shields.io/badge/3GPP_Compliance-107C41?style=for-the-badge&logo=cellular&logoColor=white" alt="3GPP Compliance" height="35"/>
+<p>
+<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+<img src="https://img.shields.io/badge/Hilt-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Hilt" />
+<img src="https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Coroutines" />
+<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
+<img src="https://img.shields.io/badge/MockK-5B4B8A?style=for-the-badge&logo=kotlin&logoColor=white" alt="MockK" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Gerrit-334155?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit" />
+<img src="https://img.shields.io/badge/adb-0E7C86?style=for-the-badge&logo=android&logoColor=white" alt="adb" />
+<img src="https://img.shields.io/badge/fastboot-143D59?style=for-the-badge&logo=android&logoColor=white" alt="fastboot" />
+<img src="https://img.shields.io/badge/GN%20%2F%20Ninja-475569?style=for-the-badge&logo=ninja&logoColor=white" alt="GN / Ninja" />
+<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
 </p>
 
-#### ⚙️ Automation, DevOps & Project Strategy
-<p align="left">
-  <!-- Selenium -->
-  <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="45" height="45"/> </a>
-  <!-- Pytest -->
-  <a href="https://docs.pytest.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" width="45" height="45"/> </a>
-  <!-- Jira -->
-  <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="Jira" width="45" height="45"/> </a>
-  <!-- Google Cloud -->
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="45" height="45"/> </a>
-  <!-- Firebase -->
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="45" height="45"/> </a>
-  <!-- CI/CD Badge -->
-  <img src="https://img.shields.io/badge/CI%2FCD_Pipelines-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="CI/CD" height="35"/>
-  <!-- Bugzilla Badge -->
-  <img src="https://img.shields.io/badge/Bugzilla-D44A1C?style=for-the-badge&logo=mozilla&logoColor=white" alt="Bugzilla" height="35"/>
+**ktlint · repo · Kanban**
+
+### Wireless & Debugging
+
+<p>
+<img src="https://img.shields.io/badge/4G%20LTE-0E7C86?style=for-the-badge" alt="4G LTE" />
+<img src="https://img.shields.io/badge/5G%20NR-143D59?style=for-the-badge" alt="5G NR" />
+<img src="https://img.shields.io/badge/VoLTE%20%2F%20IMS-2563EB?style=for-the-badge" alt="VoLTE / IMS" />
+<img src="https://img.shields.io/badge/3GPP-107C41?style=for-the-badge" alt="3GPP" />
+<img src="https://img.shields.io/badge/Bluetooth-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="Bluetooth" />
+<img src="https://img.shields.io/badge/Wi--Fi-334155?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi--Fi" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 </p>
 
-#### 🌐 Web Engineering, Analytics & Databases
-<p align="left">
-  <!-- MySQL -->
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/> </a>
-  <!-- React -->
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45"/> </a>
-  <!-- JavaScript -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/> </a>
-  <!-- Node.js -->
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="45" height="45"/> </a>
-  <!-- HTML5 -->
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/> </a>
-  <!-- CSS3 -->
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/> </a>
-  <!-- Bootstrap -->
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="45" height="45"/> </a>
-  <!-- D3.js -->
-  <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="45" height="45"/> </a>
-  <!-- Chart.js -->
-  <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="45" height="45"/> </a>
-  <!-- Figma -->
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="45" height="45"/> </a>
-</p>
+**GPS · NFC · Hotspot · Anritsu**
+
+---
+
+## Beyond the Code
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Digital%20Art-7C3AED?style=for-the-badge" alt="Digital Art" /> <img src="https://img.shields.io/badge/Video%20Editing-0E7C86?style=for-the-badge" alt="Video Editing" />
+
+</div>
+
+---
+
+## Publications
+
+<details open>
+<summary><b>Click to expand or collapse my publications</b></summary>
+
+| Paper | Published in |
+|---|---|
+| [Avila Categorization Using Machine Learning](https://ieeexplore.ieee.org/abstract/document/10099435/) | ICCCNT, 2022 |
+| [Implementations of Operative Cyber Security](https://ijsart.com/implementations-of-operative-cyber-security-55675) | IJSART, 2022 |
+| [Database Security with Fingerprint Masking](https://www.ijraset.com/research-paper/paper-on-database-security-with-fingerprint-masking) | IJRASET, 2022 |
+| [CNN Based Traffic Sign Recognition System Using OpenCV](https://www.irjet.net/archives/V8/i7/IRJET-V8I7530.pdf) | IRJET, 2021 |
+
+More on [Google Scholar](https://scholar.google.com/citations?user=Jl-Ue0IAAAAJ&hl=en).
+
+</details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7C86,100:143D59&height=95&section=footer" alt="" />
