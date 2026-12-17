@@ -16,7 +16,7 @@
 
 <br /><br />
 <a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit%20Merged%20Changes-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="My merged Gerrit changes" /></a>
-<a href="https://gitlab.com/CalyxOS"><img src="https://img.shields.io/badge/GitLab%20%7C%20CalyxOS-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="CalyxOS on GitLab" /></a>
+<a href="https://gitlab.com/deepa-rm"><img src="https://img.shields.io/badge/GitLab%20%7C%20deepa--rm-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="My GitLab account" /></a>
 
 <br />
 <img src="https://komarev.com/ghpvc/?username=DeepaRukminiMahalingappa&label=Profile%20views&color=0e7c86&style=flat" alt="Profile views" />
@@ -38,9 +38,9 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <div align="center">
 
 <a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit-Merged%20for%20Production-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit merged for production" /></a>
-<a href="https://gitlab.com/CalyxOS"><img src="https://img.shields.io/badge/GitLab-Issues%20%26%20Source-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab Issues and Source" /></a>
+<a href="https://gitlab.com/deepa-rm"><img src="https://img.shields.io/badge/GitLab-deepa--rm-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab deepa-rm" /></a>
 
-I build changes and upload them to **Gerrit** for review and merge into production — the Gerrit button opens my **merged production changes** — and use **GitLab** for CalyxOS issues and source collaboration.
+I build changes and upload them to **Gerrit** for review and merge into production — the Gerrit button opens my **merged production changes** — and use **GitLab** ([@deepa-rm](https://gitlab.com/deepa-rm)) for CalyxOS issues and source collaboration.
 
 </div>
 
