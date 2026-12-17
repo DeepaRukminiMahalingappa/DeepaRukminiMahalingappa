@@ -37,7 +37,7 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 **Development**
 
 <a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit-Profile-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit Profile" /></a>
-<a href="https://gitlab.com/deepa-rm"><img src="https://img.shields.io/badge/GitLab-deepa--rm-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab deepa-rm" /></a>
+<a href="https://gitlab.com/deepa-rm"><img src="https://img.shields.io/badge/GitLab-Profile-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab Profile" /></a>
 
 
 </div>
@@ -124,12 +124,12 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <table>
 <tr>
 <td align="center" width="220">
-<h2>🎨 🖌️ ✨</h2>
+<h2>💻</h2>
 <b>Digital Art</b><br />
-<sub>doodles · colors · pixels</sub>
+<sub>Graphic Design</sub>
 </td>
 <td align="center" width="220">
-<h2>🎬 ✂️ 🎞️</h2>
+<h2>🎬</h2>
 <b>Video Editing</b><br />
 <sub>cuts · beats · stories</sub>
 </td>
@@ -142,18 +142,16 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 
 ## Publications
 
-<details open>
-<summary><b>Click to expand or collapse my publications</b></summary>
+<div align="center">
 
-| Paper | Published in |
-|---|---|
-| [Avila Categorization Using Machine Learning](https://ieeexplore.ieee.org/abstract/document/10099435/) | ICCCNT, 2022 |
-| [Implementations of Operative Cyber Security](https://ijsart.com/implementations-of-operative-cyber-security-55675) | IJSART, 2022 |
-| [Database Security with Fingerprint Masking](https://www.ijraset.com/research-paper/paper-on-database-security-with-fingerprint-masking) | IJRASET, 2022 |
-| [CNN Based Traffic Sign Recognition System Using OpenCV](https://www.irjet.net/archives/V8/i7/IRJET-V8I7530.pdf) | IRJET, 2021 |
+<h2>📚 🔬</h2>
 
-More on [Google Scholar](https://scholar.google.com/citations?user=Jl-Ue0IAAAAJ&hl=en).
+### [Explore my research on Google Scholar](https://scholar.google.com/citations?user=Jl-Ue0IAAAAJ&hl=en)
 
-</details>
+**4 research papers · including an IEEE publication**
+
+<sub>Data Privacy · Android Security · Machine Learning · Computer Vision · Cybersecurity</sub>
+
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7C86,100:143D59&height=95&section=footer" alt="" />
