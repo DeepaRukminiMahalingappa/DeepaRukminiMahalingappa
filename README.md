@@ -37,7 +37,7 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 
 <div align="center">
 
-<a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit-Merged%20for%20Production-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit merged for production" /></a>
+<a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit-Merged%20for%20Production-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Profile" /></a>
 <a href="https://gitlab.com/deepa-rm"><img src="https://img.shields.io/badge/GitLab-deepa--rm-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab deepa-rm" /></a>
 
 **Development**
