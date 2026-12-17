@@ -15,7 +15,7 @@
 <a href="mailto:78deepurm12@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
 <br /><br />
-<a href="https://review.calyxos.org/dashboard/1000227"><img src="https://img.shields.io/badge/Gerrit%20Dashboard-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="CalyxOS Gerrit Dashboard" /></a>
+<a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit%20Merged%20Changes-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="My merged Gerrit changes" /></a>
 <a href="https://gitlab.com/CalyxOS"><img src="https://img.shields.io/badge/GitLab%20%7C%20CalyxOS-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="CalyxOS on GitLab" /></a>
 
 <br />
@@ -37,10 +37,10 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 
 <div align="center">
 
-<a href="https://review.calyxos.org/dashboard/1000227"><img src="https://img.shields.io/badge/Gerrit-Code%20Review-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit Code Review" /></a>
+<a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit-Merged%20for%20Production-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit merged for production" /></a>
 <a href="https://gitlab.com/CalyxOS"><img src="https://img.shields.io/badge/GitLab-Issues%20%26%20Source-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab Issues and Source" /></a>
 
-I usually work in **Gerrit** for code review and **GitLab** for CalyxOS issues and source collaboration.
+I usually work in **Gerrit** for code review — the Gerrit button opens my **merged production changes** — and **GitLab** for CalyxOS issues and source collaboration.
 
 </div>
 
