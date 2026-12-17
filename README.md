@@ -40,7 +40,7 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit-Merged%20for%20Production-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit merged for production" /></a>
 <a href="https://gitlab.com/CalyxOS"><img src="https://img.shields.io/badge/GitLab-Issues%20%26%20Source-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab Issues and Source" /></a>
 
-I usually work in **Gerrit** for code review — the Gerrit button opens my **merged production changes** — and **GitLab** for CalyxOS issues and source collaboration.
+I build changes and upload them to **Gerrit** for review and merge into production — the Gerrit button opens my **merged production changes** — and use **GitLab** for CalyxOS issues and source collaboration.
 
 </div>
 
