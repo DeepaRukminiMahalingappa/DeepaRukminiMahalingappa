@@ -1,10 +1,10 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:143D59,100:0E7C86&height=185&section=header&text=Hi%2C%20I%27m%20Deepa&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor&descAlignY=60&descSize=17" alt="Hi, I'm Deepa — Open Source Contributor" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:143D59,100:0E7C86&height=185&section=header&text=Hi%2C%20I%27m%20Deepa%20%F0%9F%91%8B&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor&descAlignY=60&descSize=17" alt="Hi, I'm Deepa 👋 — Open Source Contributor" />
 
 <div align="center">
 
-<a href="https://github.com/DeepaRukminiMahalingappa"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=0E7C86&center=true&vCenter=true&width=760&lines=Android+Software+Engineer;AOSP+%7C+Open+Source+Contributor;Digital+Artist+%7C+Video+Editor" alt="Android Software Engineer, AOSP, Open Source Contributor, Digital Artist, Video Editor" /></a>
+<a href="https://github.com/DeepaRukminiMahalingappa"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=0E7C86&center=true&vCenter=true&width=560&lines=Android+Software+Engineer;AOSP+%7C+Open+Source+Contributor;Digital+Artist+%7C+Video+Editor" alt="Android Software Engineer, AOSP, Open Source Contributor, Digital Artist, Video Editor" /></a>
 
-### Code by profession, art by passion, editing by obsession — dinner is usually Asian and spicy.
+**Code by profession, art by passion, editing by obsession — dinner is usually Asian and spicy.**
 
 📍 California, USA
 
@@ -14,9 +14,6 @@
 <a href="https://fb.com/twinklerdee"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="mailto:78deepurm12@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
-<br /><br />
-<a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit%20Merged%20Changes-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="My merged Gerrit changes" /></a>
-<a href="https://gitlab.com/deepa-rm"><img src="https://img.shields.io/badge/GitLab%20%7C%20deepa--rm-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="My GitLab account" /></a>
 
 <br />
 <img src="https://komarev.com/ghpvc/?username=DeepaRukminiMahalingappa&label=Profile%20views&color=0e7c86&style=flat" alt="Profile views" />
@@ -37,10 +34,11 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 
 <div align="center">
 
-<a href="https://review.calyxos.org/q/owner:1000227+status:merged"><img src="https://img.shields.io/badge/Gerrit-Merged%20for%20Production-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Profile" /></a>
+**Development**
+
+<a href="https://review.calyxos.org/dashboard/1000227"><img src="https://img.shields.io/badge/Gerrit-Profile-143D59?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit Profile" /></a>
 <a href="https://gitlab.com/deepa-rm"><img src="https://img.shields.io/badge/GitLab-deepa--rm-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab deepa-rm" /></a>
 
-**Development**
 
 </div>
 
@@ -48,9 +46,9 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 
 ## Technical Skills
 
-### Android & Platforms
+<h3 align="center">Android & Platforms</h3>
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/Android%20Framework-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Android Framework" />
 <img src="https://img.shields.io/badge/AOSP%20(Soong)-0E7C86?style=for-the-badge&logo=android&logoColor=white" alt="AOSP (Soong)" />
 <img src="https://img.shields.io/badge/Chromium-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chromium" />
@@ -60,9 +58,9 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
 </p>
 
-### Languages
+<h3 align="center">Languages</h3>
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
 <img src="https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C%2B%2B" />
@@ -74,9 +72,9 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
 </p>
 
-### Tools & Testing
+<h3 align="center">Tools & Testing</h3>
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
 <img src="https://img.shields.io/badge/Hilt-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Hilt" />
 <img src="https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Coroutines" />
@@ -92,11 +90,15 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
 </p>
 
-**ktlint · repo · Kanban**
+<p align="center">
+<img src="https://img.shields.io/badge/ktlint-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="ktlint" />
+<img src="https://img.shields.io/badge/repo-0E7C86?style=for-the-badge&logo=git&logoColor=white" alt="repo" />
+<img src="https://img.shields.io/badge/Kanban-2563EB?style=for-the-badge" alt="Kanban" />
+</p>
 
-### Wireless & Debugging
+<h3 align="center">Wireless & Debugging</h3>
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/4G%20LTE-0E7C86?style=for-the-badge" alt="4G LTE" />
 <img src="https://img.shields.io/badge/5G%20NR-143D59?style=for-the-badge" alt="5G NR" />
 <img src="https://img.shields.io/badge/VoLTE%20%2F%20IMS-2563EB?style=for-the-badge" alt="VoLTE / IMS" />
@@ -106,7 +108,12 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 </p>
 
-**GPS · NFC · Hotspot · Anritsu**
+<p align="center">
+<img src="https://img.shields.io/badge/GPS-0E7C86?style=for-the-badge" alt="GPS" />
+<img src="https://img.shields.io/badge/NFC-143D59?style=for-the-badge" alt="NFC" />
+<img src="https://img.shields.io/badge/Hotspot-2563EB?style=for-the-badge&logo=wifi&logoColor=white" alt="Hotspot" />
+<img src="https://img.shields.io/badge/Anritsu-7C3AED?style=for-the-badge" alt="Anritsu" />
+</p>
 
 ---
 
