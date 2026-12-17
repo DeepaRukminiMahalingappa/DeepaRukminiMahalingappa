@@ -49,70 +49,70 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 <h3 align="center">Android & Platforms</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Android%20Framework-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Android Framework" />
-<img src="https://img.shields.io/badge/AOSP%20(Soong)-0E7C86?style=for-the-badge&logo=android&logoColor=white" alt="AOSP (Soong)" />
-<img src="https://img.shields.io/badge/Chromium-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chromium" />
-<img src="https://img.shields.io/badge/OTA%20%2F%20UpdateEngine-334155?style=for-the-badge&logo=android&logoColor=white" alt="OTA / UpdateEngine" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/Linux-334155?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+<a href="https://developer.android.com/"><img src="https://img.shields.io/badge/Android%20Framework-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Android Framework" /></a>
+<a href="https://source.android.com/"><img src="https://img.shields.io/badge/AOSP%20(Soong)-0E7C86?style=for-the-badge&logo=android&logoColor=white" alt="AOSP (Soong)" /></a>
+<a href="https://chromiumdash.appspot.com/"><img src="https://img.shields.io/badge/Chromium-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chromium" /></a>
+<a href="https://source.android.com/docs/core/ota"><img src="https://img.shields.io/badge/OTA%20%2F%20UpdateEngine-334155?style=for-the-badge&logo=android&logoColor=white" alt="OTA / UpdateEngine" /></a>
+<a href="https://www.android.com/"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /></a>
+<a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-334155?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" /></a>
+<a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" /></a>
 </p>
 
 <h3 align="center">Languages</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C%2B%2B" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-B7A600?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+<a href="https://kotlinlang.org/"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" /></a>
+<a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
+<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C%2B%2B" /></a>
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-B7A600?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" /></a>
+<a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" /></a>
 </p>
 
 <h3 align="center">Tools & Testing</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
-<img src="https://img.shields.io/badge/Hilt-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Hilt" />
-<img src="https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Coroutines" />
-<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
-<img src="https://img.shields.io/badge/MockK-5B4B8A?style=for-the-badge&logo=kotlin&logoColor=white" alt="MockK" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Gerrit-334155?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit" />
-<img src="https://img.shields.io/badge/adb-0E7C86?style=for-the-badge&logo=android&logoColor=white" alt="adb" />
-<img src="https://img.shields.io/badge/fastboot-143D59?style=for-the-badge&logo=android&logoColor=white" alt="fastboot" />
-<img src="https://img.shields.io/badge/GN%20%2F%20Ninja-475569?style=for-the-badge&logo=ninja&logoColor=white" alt="GN / Ninja" />
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+<a href="https://gradle.org/"><img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" /></a>
+<a href="https://dagger.dev/hilt/"><img src="https://img.shields.io/badge/Hilt-143D59?style=for-the-badge&logo=android&logoColor=white" alt="Hilt" /></a>
+<a href="https://kotlinlang.org/docs/coroutines-overview.html"><img src="https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Coroutines" /></a>
+<a href="https://junit.org/"><img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" /></a>
+<a href="https://mockk.io/"><img src="https://img.shields.io/badge/MockK-5B4B8A?style=for-the-badge&logo=kotlin&logoColor=white" alt="MockK" /></a>
+<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://www.gerritcodereview.com/"><img src="https://img.shields.io/badge/Gerrit-334155?style=for-the-badge&logo=gerrit&logoColor=white" alt="Gerrit" /></a>
+<a href="https://developer.android.com/tools/adb"><img src="https://img.shields.io/badge/adb-0E7C86?style=for-the-badge&logo=android&logoColor=white" alt="adb" /></a>
+<a href="https://source.android.com/docs/core/architecture/bootloader/fastbootd"><img src="https://img.shields.io/badge/fastboot-143D59?style=for-the-badge&logo=android&logoColor=white" alt="fastboot" /></a>
+<a href="https://gn.googlesource.com/gn/"><img src="https://img.shields.io/badge/GN%20%2F%20Ninja-475569?style=for-the-badge&logo=ninja&logoColor=white" alt="GN / Ninja" /></a>
+<a href="https://gitlab.com/"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+<a href="https://www.atlassian.com/software/jira"><img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" /></a>
+<a href="https://www.selenium.dev/"><img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" /></a>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/ktlint-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="ktlint" />
-<img src="https://img.shields.io/badge/repo-0E7C86?style=for-the-badge&logo=git&logoColor=white" alt="repo" />
-<img src="https://img.shields.io/badge/Kanban-2563EB?style=for-the-badge" alt="Kanban" />
+<a href="https://pinterest.github.io/ktlint/"><img src="https://img.shields.io/badge/ktlint-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="ktlint" /></a>
+<a href="https://source.android.com/docs/setup/reference/repo"><img src="https://img.shields.io/badge/repo-0E7C86?style=for-the-badge&logo=git&logoColor=white" alt="repo" /></a>
+<a href="https://www.atlassian.com/agile/kanban"><img src="https://img.shields.io/badge/Kanban-2563EB?style=for-the-badge" alt="Kanban" /></a>
 </p>
 
 <h3 align="center">Wireless & Debugging</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/4G%20LTE-0E7C86?style=for-the-badge" alt="4G LTE" />
-<img src="https://img.shields.io/badge/5G%20NR-143D59?style=for-the-badge" alt="5G NR" />
-<img src="https://img.shields.io/badge/VoLTE%20%2F%20IMS-2563EB?style=for-the-badge" alt="VoLTE / IMS" />
-<img src="https://img.shields.io/badge/3GPP-107C41?style=for-the-badge" alt="3GPP" />
-<img src="https://img.shields.io/badge/Bluetooth-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="Bluetooth" />
-<img src="https://img.shields.io/badge/Wi--Fi-334155?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi--Fi" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+<a href="https://www.3gpp.org/technologies/keywords-acronyms/97-lte"><img src="https://img.shields.io/badge/4G%20LTE-0E7C86?style=for-the-badge" alt="4G LTE" /></a>
+<a href="https://www.3gpp.org/technologies/5g-system-overview"><img src="https://img.shields.io/badge/5G%20NR-143D59?style=for-the-badge" alt="5G NR" /></a>
+<a href="https://www.gsma.com/solutions-and-impact/technologies/networks/volte/"><img src="https://img.shields.io/badge/VoLTE%20%2F%20IMS-2563EB?style=for-the-badge" alt="VoLTE / IMS" /></a>
+<a href="https://www.3gpp.org/"><img src="https://img.shields.io/badge/3GPP-107C41?style=for-the-badge" alt="3GPP" /></a>
+<a href="https://www.bluetooth.com/"><img src="https://img.shields.io/badge/Bluetooth-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="Bluetooth" /></a>
+<a href="https://www.wi-fi.org/"><img src="https://img.shields.io/badge/Wi--Fi-334155?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi--Fi" /></a>
+<a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" /></a>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/GPS-0E7C86?style=for-the-badge" alt="GPS" />
-<img src="https://img.shields.io/badge/NFC-143D59?style=for-the-badge" alt="NFC" />
-<img src="https://img.shields.io/badge/Hotspot-2563EB?style=for-the-badge&logo=wifi&logoColor=white" alt="Hotspot" />
-<img src="https://img.shields.io/badge/Anritsu-7C3AED?style=for-the-badge" alt="Anritsu" />
+<a href="https://www.gps.gov/"><img src="https://img.shields.io/badge/GPS-0E7C86?style=for-the-badge" alt="GPS" /></a>
+<a href="https://nfc-forum.org/"><img src="https://img.shields.io/badge/NFC-143D59?style=for-the-badge" alt="NFC" /></a>
+<a href="https://www.wi-fi.org/"><img src="https://img.shields.io/badge/Hotspot-2563EB?style=for-the-badge&logo=wifi&logoColor=white" alt="Hotspot" /></a>
+<a href="https://www.anritsu.com/"><img src="https://img.shields.io/badge/Anritsu-7C3AED?style=for-the-badge" alt="Anritsu" /></a>
 </p>
 
 ---
@@ -121,7 +121,20 @@ Android software engineer specializing in privacy-focused AOSP and Chromium deve
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Digital%20Art-7C3AED?style=for-the-badge" alt="Digital Art" /> <img src="https://img.shields.io/badge/Video%20Editing-0E7C86?style=for-the-badge" alt="Video Editing" />
+<table>
+<tr>
+<td align="center" width="220">
+<h2>🎨 🖌️ ✨</h2>
+<b>Digital Art</b><br />
+<sub>doodles · colors · pixels</sub>
+</td>
+<td align="center" width="220">
+<h2>🎬 ✂️ 🎞️</h2>
+<b>Video Editing</b><br />
+<sub>cuts · beats · stories</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
